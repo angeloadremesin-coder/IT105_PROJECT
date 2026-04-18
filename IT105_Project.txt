@@ -1,0 +1,70 @@
+Factorial
+import java.util.Scanner;
+public class Factorial {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+
+        System.out.print("Enter a number: ");
+        int num = scanner.nextInt();
+
+        long result = 1;
+
+        for (int i = 1; i <= num; i++) {
+            result *= i;
+        }
+
+        System.out.println(num + "! = " + result);
+
+        scanner.close();
+    }
+}
+
+
+Rule of Sum
+
+import java.util.Scanner;
+
+public class RuleOfSum {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter number of Python courses: ");
+        int python = sc.nextInt();
+
+        System.out.print("Enter number of Java courses: ");
+        int java = sc.nextInt();
+
+        // Rule of Sum
+        int totalChoices = python + java;
+
+        System.out.println("Total number of choices: " + totalChoices);
+
+        sc.close();
+    }
+}
+
+Rule of Product
+
+import java.util.Scanner;
+
+public class RuleOfProduct {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter choices for first letter: ");
+        int first = sc.nextInt();
+
+        System.out.print("Enter choices for second letter: ");
+        int second = sc.nextInt();
+
+        System.out.print("Enter choices for digit: ");
+        int digit = sc.nextInt();
+
+        // Rule of Product
+        int totalPasswords = first * second * digit;
+
+        System.out.println("Total number of passwords: " + totalPasswords);
+
+        sc.close();
+    }
+}
